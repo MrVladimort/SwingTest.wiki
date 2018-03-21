@@ -12,7 +12,7 @@ POST /order
 ===
 ##### Compose order and saving it to database
 Request body
-```json
+```
 {
     [
       { "id": "ID-1", "weight": 345 },
