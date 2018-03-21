@@ -10,7 +10,7 @@ GET /order
 
 POST /order 
 ===
-##### Compose order and saving it to database
+##### Compose order from smallest packages to biggest and saving it to database
 Request body
 ```
 {
